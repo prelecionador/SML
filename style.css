@@ -1,0 +1,59 @@
+/* style.css */
+body { 
+    font-family: Arial, sans-serif; 
+    padding: 20px; 
+    max-width: 600px; 
+    margin: auto; 
+    background-color: #f4f4f9; 
+}
+h1 { 
+    color: #333; 
+    text-align: center; 
+}
+textarea, input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #0056b3;
+}
+#output {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: #e9f5ff;
+    text-align: center;
+}
+#newWordSection {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px dashed #ff9800;
+    background-color: #fff3e0;
+    border-radius: 4px;
+    display: none; /* Inicia oculto */
+    text-align: center;
+}
+#newWordLabel {
+    font-weight: bold;
+    color: #e65100;
+}
+#retrainButton {
+    background-color: #ff9800;
+    margin-top: 5px;
+}
+#retrainButton:hover {
+    background-color: #e68a00;
+}
